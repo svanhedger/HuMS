@@ -1,0 +1,44 @@
+---
+layout: base.njk
+title: Customize
+kicker: Customize
+heading: Build your own set
+lead: Filter the full corpus to the recordings you need, then download just those sounds, their spectrograms, and a matching spreadsheet as one zip file.
+description: Filter the HuMS Corpus by language, talker, audience, and musicality ratings, then download just the recordings you need.
+---
+{% include "page-head.njk" %}
+{%- set conf = { categories: customize.categories, ranges: customize.ranges, table: customize.table, max: customize.max_download, raw: site.raw } %}
+<section class="block custom">
+ <div class="wrap custom-grid">
+  <aside class="filters" aria-label="Filters">
+   <div class="filters-head"><h2>Filters</h2><button type="button" class="link-btn" id="reset">Reset all</button></div>
+   <div id="filters"><p class="muted">Loading the corpus…</p></div>
+  </aside>
+  <div class="results">
+   <div class="summary">
+    <p id="count" class="count" aria-live="polite">Loading…</p>
+    <div class="dl">
+     <fieldset class="dl-opts">
+      <legend class="sr-only">Include in download</legend>
+      <label><input type="checkbox" id="inc-sounds" checked> Sounds (.wav)</label>
+      <label><input type="checkbox" id="inc-specs" checked> Spectrograms (.png)</label>
+      <label><input type="checkbox" checked disabled> Spreadsheet (.csv)</label>
+     </fieldset>
+     <div class="dl-actions">
+      <button type="button" class="btn" id="download" disabled>Download zip</button>
+      <button type="button" class="btn ghost" id="download-csv" disabled>Spreadsheet only</button>
+     </div>
+     <p id="dl-note" class="muted small"></p>
+     <div id="progress" class="progress" hidden><div class="bar"><span></span></div><p class="small"></p><button type="button" class="link-btn" id="cancel">Cancel</button></div>
+    </div>
+   </div>
+   <div class="table-wrap">
+    <table class="data" id="table"><thead></thead><tbody></tbody></table>
+   </div>
+   <nav class="pager" id="pager" aria-label="Table pages"></nav>
+  </div>
+ </div>
+</section>
+<script id="custom-conf" type="application/json">{{ conf | dump | safe }}</script>
+<script src="/assets/fflate.js"></script>
+<script src="/assets/customize.js"></script>

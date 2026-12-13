@@ -4,6 +4,8 @@ intro: >-
   Alternatively, you can download different versions of the corpus directly from this page.
   These include the full set of recordings (HuMS), as well as smaller subsets of recordings
   (HuMS-A1, HuMS-A2) that have been validated by a larger number of raters.
+  To pick your own subset (for example by language, talker, or musicality rating),
+  use the [Customize](/customize/) page.
 
 versions:
   - name: Full Corpus (HuMS)

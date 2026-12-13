@@ -8,9 +8,26 @@
   "funding": "The development of this corpus was supported by a SSHRC Insight Development Grant (2024).",
   "owner": "Stephen Van Hedger",
   "nav": [
-    {"text": "About", "url": "/"},
-    {"text": "Download", "url": "/download/"},
-    {"text": "Meet the Team", "url": "/people/"},
-    {"text": "Listen", "url": "/listen/"}
-  ]
+    {
+      "text": "About",
+      "url": "/"
+    },
+    {
+      "text": "Download",
+      "url": "/download/"
+    },
+    {
+      "text": "Customize",
+      "url": "/customize/"
+    },
+    {
+      "text": "Meet the Team",
+      "url": "/people/"
+    },
+    {
+      "text": "Listen",
+      "url": "/listen/"
+    }
+  ],
+  "raw": "https://raw.githubusercontent.com/svanhedger/HuMS/main/HuMS"
 }
