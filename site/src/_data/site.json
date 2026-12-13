@@ -1,0 +1,16 @@
+{
+  "title": "HuMS Corpus",
+  "longTitle": "The Huron Musical Speech (HuMS) Corpus",
+  "url": "https://hums-corpus.org",
+  "description": "The Huron Musical Speech (HuMS) Corpus: over 4,800 short excerpts of non-English audiobook speech, with acoustic, linguistic, and perceptual (musicality) measures for each excerpt.",
+  "github": "https://github.com/svanhedger/HuMS",
+  "lab": "https://haplab.ca",
+  "funding": "The development of this corpus was supported by a SSHRC Insight Development Grant (2024).",
+  "owner": "Stephen Van Hedger",
+  "nav": [
+    {"text": "About", "url": "/"},
+    {"text": "Download", "url": "/download/"},
+    {"text": "Meet the Team", "url": "/people/"},
+    {"text": "Listen", "url": "/listen/"}
+  ]
+}

@@ -1,0 +1,22 @@
+---
+layout: base.njk
+title: Download
+kicker: Download
+heading: Get the corpus
+---
+{% include "page-head.njk" %}
+<section class="block">
+ <div class="wrap narrow">
+  {{ downloads.intro | md | safe }}
+{%- for v in downloads.versions %}
+  <article class="version">
+   <div>
+    <h2>{{ v.name }}</h2>
+    <p class="meta">{{ v.recordings }} recordings · {{ v.size }}</p>
+    {{ v.text | md | safe }}
+   </div>
+   <a class="btn" href="{{ v.url }}">Download ({{ v.size }})</a>
+  </article>
+{%- endfor %}
+ </div>
+</section>

@@ -1,0 +1,41 @@
+# Listen page. Each group has one "Musical" and one "Nonmusical" example.
+# Sound files live in static/samples/ as <file>.wav, with the spectrogram as <file>.png
+# (copied from HuMS/sounds/ and HuMS/spectrograms/).
+intro: >-
+  Although the full corpus contains over 4,800 recordings, we have highlighted some of the
+  most and least musical recordings, as identified by our set of internal raters. These are
+  categorized based on speaker sex (male, female) as well as intended audience (child, adult).
+
+groups:
+  - title: Female Talker, Adult-Directed Speech
+    samples:
+      - label: Musical
+        file: a_f_pol_01-01-434
+        language: Polish
+      - label: Nonmusical
+        file: a_f_pol_01-01-585
+        language: Polish
+  - title: Female Talker, Child-Directed Speech
+    samples:
+      - label: Musical
+        file: c_f_deu_02-01-168
+        language: German
+      - label: Nonmusical
+        file: c_f_deu_02-01-177
+        language: German
+  - title: Male Talker, Adult-Directed Speech
+    samples:
+      - label: Musical
+        file: a_m_rus_01-01-281
+        language: Russian
+      - label: Nonmusical
+        file: a_m_nld_01-02-121
+        language: Dutch
+  - title: Male Talker, Child-Directed Speech
+    samples:
+      - label: Musical
+        file: c_m_pol_01-09-257
+        language: Polish
+      - label: Nonmusical
+        file: c_m_pol_01-07-358
+        language: Polish
