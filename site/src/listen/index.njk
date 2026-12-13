@@ -1,0 +1,26 @@
+---
+layout: base.njk
+title: Listen
+kicker: Listen
+heading: Sample sounds
+---
+{% include "page-head.njk" %}
+<section class="block">
+ <div class="wrap">
+  <div class="narrow">{{ listen.intro | md | safe }}</div>
+{%- for g in listen.groups %}
+  <h2 class="group-title">{{ g.title }}</h2>
+  <div class="samples">
+{%- for s in g.samples %}
+   <article class="sample">
+    <h3 class="tag {{ s.label | lower }}">{{ s.label }}</h3>
+    <dl class="details"><dt>Filename</dt><dd>{{ s.file }}.wav</dd><dt>Language</dt><dd>{{ s.language }}</dd></dl>
+    <audio controls preload="none" src="/samples/{{ s.file }}.wav">Your browser does not support the audio element.</audio>
+    <img src="/samples/{{ s.file }}.png" alt="Spectrogram of {{ s.file }}.wav" loading="lazy">
+   </article>
+{%- endfor %}
+  </div>
+{%- endfor %}
+  <div class="narrow">{% include "use-note.njk" %}</div>
+ </div>
+</section>
