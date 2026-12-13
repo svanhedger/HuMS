@@ -15,7 +15,7 @@ versions:
     text: >-
       This release is for the full corpus (i.e., all 4,834 recordings). In addition to the
       recordings, the release contains spectrograms of each recording and a spreadsheet
-      (HuMS.csv) with the acoustic, linguistic, and perceptual analyses of each recording.
+      (HuMS-Complete.csv) with the acoustic, linguistic, and perceptual analyses of each recording.
       The perceptual ratings come from a set (*n* = 5) of internal raters, who rated all
       stimuli in the corpus.
 
