@@ -2,6 +2,8 @@ import { load as yamlLoad } from "js-yaml";
 import markdownIt from "markdown-it";
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 
+// The corpus spreadsheet in the repo (one level up from site/).
+const CORPUS_CSV = "../HuMS/HuMS-Complete.csv";
 const md = markdownIt({ html: true, linkify: false, typographer: true });
 
 // Minimal RFC 4180 CSV parser (quoted fields may contain commas and quotes).
@@ -28,9 +30,9 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("md", (s) => md.render(s || ""));
   eleventyConfig.addFilter("mdi", (s) => md.renderInline(s || ""));
   // The Customize page loads the full corpus table as JSON: {cols, rows}, values kept as in the CSV.
-  eleventyConfig.addWatchTarget("data/HuMS-Complete.csv");
+  eleventyConfig.addWatchTarget(CORPUS_CSV);
   eleventyConfig.on("eleventy.after", ({ dir }) => {
-    const [cols, ...rows] = parseCsv(readFileSync("data/HuMS-Complete.csv", "utf8").replace(/^\uFEFF/, ""));
+    const [cols, ...rows] = parseCsv(readFileSync(CORPUS_CSV, "utf8").replace(/^\uFEFF/, ""));
     mkdirSync(`${dir.output}/data`, { recursive: true });
     writeFileSync(`${dir.output}/data/hums.json`, JSON.stringify({ cols, rows }));
   });

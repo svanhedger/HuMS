@@ -1,4 +1,4 @@
-# Customize page. Filters are built from data/HuMS-Complete.csv (column names on the left).
+# Customize page. Filters are built from HuMS/HuMS-Complete.csv (column names on the left).
 # Checkbox filters: one box per value found in the column.
 categories:
   - column: Language

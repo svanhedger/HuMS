@@ -12,7 +12,7 @@
     return e;
   };
   // Display labels for a few raw values (the spreadsheet keeps the originals).
-  var LABEL = { "Ukranian": "Ukrainian", "Children": "Child" };
+  var LABEL = { "Children": "Child" };
   var label = function (v) { v = String(v).trim(); return LABEL[v] || v; };
   var num = function (v) { var n = parseFloat(v); return isFinite(n) ? n : null; };
   var fmt = function (n, step) { var d = step >= 1 ? 0 : step >= 0.1 ? 1 : 2; return n.toFixed(d); };

@@ -21,8 +21,8 @@ Sample sounds and spectrograms for the Listen page are in `site/static/samples/`
 
 ## Customize page
 
-The Customize page reads `site/data/HuMS-Complete.csv` (turned into `/data/hums.json` at build time).
-To update the corpus spreadsheet, replace that file and push. Visitors' zips fetch sounds and
+The Customize page reads the corpus spreadsheet `HuMS/HuMS-Complete.csv` (turned into `/data/hums.json`
+at build time), so updating that file and pushing to `main` also updates the website. Visitors' zips fetch sounds and
 spectrograms straight from this repository's `HuMS/sounds/` and `HuMS/spectrograms/` folders on `main`,
 so those paths must stay where they are.
 
