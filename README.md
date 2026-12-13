@@ -1,5 +1,5 @@
 
-<p align="center"><img src="https://haplab.ca/images/huronu.png" height=75px alt="Huron University Crest"/></p>
+<p align="center"><img src="https://huronu.ca/wp-content/themes/theme/images/huron-logo2.svg" height=75px alt="Huron University Crest"/></p>
 </br>
 
 
