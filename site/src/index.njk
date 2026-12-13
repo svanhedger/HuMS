@@ -10,7 +10,7 @@ layout: base.njk
    <a class="btn" href="/download/">Download the corpus</a>
    <a class="btn ghost" href="/listen/">Listen to examples</a>
   </div>
-  <div class="hero-art crest"><img src="/images/huron-crest.png" alt="Huron University College crest" width="154" height="190"></div>
+  <div class="hero-art crest"><img src="/images/huron-crest.png" alt="Huron University College crest" width="140" height="171"></div>
  </div>
 </section>
 
@@ -22,13 +22,13 @@ layout: base.njk
    {{ p | md | safe }}
 {%- endfor %}
   </div>
-  <aside>
-   <figure class="logo"><img src="/images/research-hums.svg" alt="HuMS Corpus logo: a brain split between speech and music" width="320" height="160"></figure>
+  <aside>   
    <dl class="stats">
 {%- for s in about.stats %}
     <div><dt>{{ s.value }}</dt><dd>{{ s.label }}</dd></div>
 {%- endfor %}
    </dl>
+   <figure class="logo"><img src="/images/research-hums.svg" alt="HuMS Corpus logo: a brain split between speech and music" width="160" height="80"></figure>
   </aside>
  </div>
 </section>
