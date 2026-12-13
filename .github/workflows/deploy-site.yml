@@ -20,10 +20,9 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  # TODO: confirm these three against the AWS console before the first run.
   BUCKET: hums-corpus.org
   REGION: us-east-2
-  DISTRIBUTION: REPLACE_WITH_CLOUDFRONT_ID
+  DISTRIBUTION: E2IKMLP6KYS17L
   ROLE: arn:aws:iam::555337169545:role/hums-deploy
 
 defaults:
@@ -79,7 +78,5 @@ jobs:
             aws s3 sync preview/ "s3://$BUCKET/_test/" --delete --only-show-errors
             paths="/_test/*"
           fi
-          if [ "$DISTRIBUTION" != "REPLACE_WITH_CLOUDFRONT_ID" ]; then
-            aws cloudfront create-invalidation --distribution-id "$DISTRIBUTION" --paths "$paths"
-          fi
+          aws cloudfront create-invalidation --distribution-id "$DISTRIBUTION" --paths "$paths"
           echo "### Deployed to ${target}: https://hums-corpus.org/$([ "$target" = live ] || echo _test/index.html)" >> "$GITHUB_STEP_SUMMARY"
