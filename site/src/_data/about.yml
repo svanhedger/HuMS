@@ -1,0 +1,42 @@
+# Home page text. Markdown is allowed (*italics*, [links](https://...)).
+lead: Over 4,800 short excerpts of non-English audiobook speech, each described by its acoustic, linguistic, and perceptual features.
+
+# The numbers shown under the introduction.
+stats:
+  - value: "4,834"
+    label: excerpts
+  - value: "14"
+    label: talkers (8 female, 6 male)
+  - value: "7"
+    label: languages
+
+paragraphs:
+  - >-
+    The Huron Musical Speech (HuMS) Corpus contains over 4,800 short (1–4 second)
+    excerpts taken from non-English audiobooks uploaded to [LibriVox](https://librivox.org).
+    In total, the corpus contains 14 talkers (8 female, 6 male), 7 languages (German,
+    Polish, Dutch, Greek, Russian, Ukrainian, and Portuguese), and also codes for whether
+    the audiobook excerpt was taken from a child-directed book (*n* = 2,270) or an
+    adult-directed book (*n* = 2,564).
+  - >-
+    Each excerpt has been analyzed in terms of acoustic, linguistic, and perceptual
+    features. Acoustic features include fundamental frequency (F0) mean, F0 standard
+    deviation, F0 stability, and spectral centroid. Linguistic features include a textual
+    representation of the speech, as well as both automatically and manually counted
+    number of syllables. From the syllable counts, the corpus additionally contains a
+    measure of speaking rate (syllables per second). Perceptual ratings include melodic,
+    rhythmic, and pleasantness ratings from a small (*n* = 5) number of internal raters
+    who provided ratings for the entire corpus. Additionally, subsets of excerpts from the
+    corpus have been rated by a larger number of raters (total *n* = 420) in the
+    validation of the corpus.
+  - >-
+    This corpus was developed to allow researchers to investigate the *incidental
+    musicality* of speech. Although speech and song are not typically confused by
+    listeners, both are dynamic signals that vary in pitch and timing. Thus, even if a
+    speaker is not intending to do so, occasionally the speech signal might sound more
+    musical. We anticipate that the HuMS Corpus can be used for assessing how the
+    musicality of speech differs as a function of speaker sex and intended audience
+    (child-directed versus adult-directed), as well as how the musicality of speech
+    relates to how speech is attended to and remembered. Additional uses of the corpus
+    might include generating new "speech-to-song" stimuli, training models on
+    differentiating speech and song, or other applications we have not considered!

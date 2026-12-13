@@ -1,0 +1,42 @@
+# Download page. Each version links to a release asset on GitHub.
+intro: >-
+  Please visit the [GitHub page](https://github.com/svanhedger/HuMS) to access the corpus.
+  Alternatively, you can download different versions of the corpus directly from this page.
+  These include the full set of recordings (HuMS), as well as smaller subsets of recordings
+  (HuMS-A1, HuMS-A2) that have been validated by a larger number of raters.
+
+versions:
+  - name: Full Corpus (HuMS)
+    url: https://github.com/svanhedger/HuMS/releases/download/v1.1/HuMS-FULL.zip
+    size: 1.44 GB
+    recordings: "4,834"
+    text: >-
+      This release is for the full corpus (i.e., all 4,834 recordings). In addition to the
+      recordings, the release contains spectrograms of each recording and a spreadsheet
+      (HuMS.csv) with the acoustic, linguistic, and perceptual analyses of each recording.
+      The perceptual ratings come from a set (*n* = 5) of internal raters, who rated all
+      stimuli in the corpus.
+
+  - name: Abridged Version 01 (HuMS-A1)
+    url: https://github.com/svanhedger/HuMS/releases/download/v2.1/HuMS-A1.zip
+    size: 50.8 MB
+    recordings: "160"
+    text: >-
+      The HuMS-A1 contains 160 recordings: the top 20 and bottom 20 recordings in terms of
+      perceived musicality for the categories of talker sex (male, female) and intended
+      audience (child-directed, adult-directed). The download includes the 160 recordings,
+      as well as a data file (HuMS-A1.csv) containing the acoustic, linguistic, and
+      perceptual ratings from both the smaller set of trusted raters (*n* = 5) as well as a
+      larger group of raters (total *n* = 100; *n* = 50 per talker sex).
+
+  - name: Abridged Version 02 (HuMS-A2)
+    url: https://github.com/svanhedger/HuMS/releases/download/v3.1/HuMS-A2.zip
+    size: 131 MB
+    recordings: "420"
+    text: >-
+      The HuMS-A2 contains 420 recordings: the top 15 and bottom 15 recordings in terms of
+      perceived musicality for each unique talker in the corpus (*n* = 14). The download
+      includes the 420 recordings, as well as a data file (HuMS-A2.csv) containing the
+      acoustic, linguistic, and perceptual ratings from both the smaller set of trusted
+      raters (*n* = 5) as well as a larger group of raters (total *n* = 320; *n* = 18 to 27
+      per talker).

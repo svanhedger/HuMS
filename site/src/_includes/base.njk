@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if title %}{{ title }} | {% endif %}{{ site.longTitle }}</title>
+<meta name="description" content="{{ description or site.description }}">
+<link rel="canonical" href="{{ site.url }}{{ page.url }}">
+<meta property="og:title" content="{{ title or site.longTitle }}">
+<meta property="og:description" content="{{ description or site.description }}">
+<meta property="og:url" content="{{ site.url }}{{ page.url }}">
+<meta property="og:image" content="{{ site.url }}/images/research-hums.svg">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+ <div class="wrap">
+  <a class="brand" href="/" aria-label="HuMS Corpus home"><img class="brand-logo" src="/images/hums-mark.svg" alt="" width="54" height="44"><span class="brand-name">HuMS Corpus</span></a>
+  <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav class="nav" id="nav" aria-label="Main">
+   <ul>
+{%- for item in site.nav %}
+    <li><a href="{{ item.url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.text }}</a></li>
+{%- endfor %}
+   </ul>
+  </nav>
+ </div>
+</header>
+
+<main id="main">
+{{ content | safe }}
+</main>
+
+<footer class="site-footer">
+ <div class="wrap">
+  <div><p><strong>The Huron Musical Speech (HuMS) Corpus</strong></p><p>{{ site.funding }}</p></div>
+  <div><p><a href="{{ site.github }}">GitHub</a> · <a href="{{ site.lab }}">HAP Lab</a></p><p>© {% year %} {{ site.owner }}</p></div>
+ </div>
+</footer>
+<script src="/assets/nav.js"></script>
+</body>
+</html>

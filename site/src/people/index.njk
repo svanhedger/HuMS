@@ -1,0 +1,17 @@
+---
+layout: base.njk
+title: Meet the Team
+kicker: People
+heading: Meet the team
+---
+{% include "page-head.njk" %}
+<section class="block">
+ <div class="wrap narrow">
+  <ul class="team">
+{%- for m in people.team %}
+   <li><strong>{{ m.name }}</strong><span>{{ m.role }}</span></li>
+{%- endfor %}
+  </ul>
+  {% include "use-note.njk" %}
+ </div>
+</section>
