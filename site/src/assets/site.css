@@ -154,10 +154,13 @@ a.card:hover{transform:translateY(-4px);box-shadow:0 2px 4px rgba(12,2,73,.06),0
 .brand{display:inline-flex;align-items:center;gap:.65rem;text-decoration:none;color:var(--navy);font:700 1.1rem/1 var(--serif)}
 .brand:hover{color:var(--navy)}
 .brand:hover .mark{transform:rotate(-8deg) scale(1.05)}
-.hero-art.wide{aspect-ratio:2/1;width:min(380px,100%);border-radius:var(--radius);border:0;background:#f6f3f4;box-shadow:0 14px 34px rgba(12,2,73,.14)}
-.hero-art.wide img{width:100%}
-@media (max-width:760px){.hero-art.wide{width:260px}}
-.split-top aside .photo{margin-bottom:1.5rem}
+.brand-logo{height:2.6rem;width:auto;transition:transform .2s}
+.brand:hover .brand-logo{transform:rotate(-6deg) scale(1.05)}
+.hero-art.crest{aspect-ratio:auto;width:auto;border-radius:0;border:2px solid var(--navy);background:var(--paper);padding:1.5rem 2rem;overflow:visible}
+.hero-art.crest img{width:150px}
+@media (max-width:760px){.hero-art.crest{padding:.8rem 1rem}.hero-art.crest img{width:80px}}
+.logo{margin:0 0 1.5rem;border:2px solid var(--navy);background:#f6f3f4}
+.logo img{width:100%}
 .stats{display:grid;gap:.8rem;margin:0}
 .stats div{display:flex;align-items:baseline;gap:.8rem;padding:.6rem 0;border-bottom:1px solid var(--line)}
 .stats dt{font:700 1.9rem/1 var(--serif);color:var(--red);min-width:4.5rem}
@@ -183,4 +186,4 @@ a.card:hover{transform:translateY(-4px);box-shadow:0 2px 4px rgba(12,2,73,.06),0
 .details dt{font-weight:600;color:var(--navy)}
 .details dd{margin:0;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.88rem;align-self:center}
 .sample audio{width:100%}
-.sample img{border-radius:10px;border:1px solid var(--line);background:#fff}
+.sample img{border:2px solid var(--navy);background:#fff}
