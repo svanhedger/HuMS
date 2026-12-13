@@ -1,0 +1,71 @@
+# Customize page. Filters are built from HuMS/HuMS-Complete.csv (column names on the left).
+# Checkbox filters: one box per value found in the column.
+categories:
+  - column: Language
+    label: Language
+  - column: Sex
+    label: Talker sex
+  - column: Audience
+    label: Intended audience
+  - column: Talker_ID
+    label: Talker
+    collapsed: true
+
+# Range sliders. step sets how finely the handles move.
+ranges:
+  - column: MEAN_MUSICAL
+    label: Musicality rating
+    step: 0.1
+  - column: MEAN_MELODIC
+    label: Melodic rating
+    step: 0.1
+  - column: MEAN_RHYTHMIC
+    label: Rhythmic rating
+    step: 0.1
+  - column: MEAN_PLEASANT
+    label: Pleasantness rating
+    step: 0.1
+  - column: Length
+    label: Length (s)
+    step: 0.1
+  - column: Speaking_Rate
+    label: Speaking rate (syllables/s)
+    step: 0.1
+  - column: F0_mean
+    label: Mean F0 (Hz)
+    step: 1
+  - column: STM_SVM_pSong
+    label: Song-likeness (model p[song])
+    step: 0.01
+
+# Table columns (the download always includes every column).
+table:
+  - column: sound
+    label: Sound
+  - column: Language
+    label: Language
+  - column: Sex
+    label: Sex
+  - column: Audience
+    label: Audience
+  - column: Talker_ID
+    label: Talker
+  - column: MEAN_MUSICAL
+    label: Musical
+  - column: MEAN_MELODIC
+    label: Melodic
+  - column: MEAN_RHYTHMIC
+    label: Rhythmic
+  - column: MEAN_PLEASANT
+    label: Pleasant
+  - column: Length
+    label: Length
+  - column: Speaking_Rate
+    label: Rate
+  - column: F0_mean
+    label: F0
+  - column: Text
+    label: Transcript
+
+# Largest set that can be zipped in the browser; bigger sets point to the full release.
+max_download: 1000

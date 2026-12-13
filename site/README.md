@@ -13,10 +13,18 @@ All content lives in `site/src/_data/`:
 | `downloads.yml` | Download page: each corpus version, its release link and size |
 | `people.yml` | Meet the Team list, in display order |
 | `listen.yml` | Listen page: the example groups and their sound files |
+| `customize.yml` | Customize page: which columns become checkbox filters, sliders and table columns; zip size limit |
 | `site.json` | Site name, menu, footer (funding line, GitHub and lab links) |
 
 Sample sounds and spectrograms for the Listen page are in `site/static/samples/`
 (`<file>.wav` and `<file>.png`, copied from `HuMS/sounds/` and `HuMS/spectrograms/`).
+
+## Customize page
+
+The Customize page reads the corpus spreadsheet `HuMS/HuMS-Complete.csv` (turned into `/data/hums.json`
+at build time), so updating that file and pushing to `main` also updates the website. Visitors' zips fetch sounds and
+spectrograms straight from this repository's `HuMS/sounds/` and `HuMS/spectrograms/` folders on `main`,
+so those paths must stay where they are.
 
 ## Build locally
 

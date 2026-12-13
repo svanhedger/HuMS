@@ -1,14 +1,15 @@
 name: Deploy hums-corpus.org
 
 # Builds the website in site/ and copies it to the hums-corpus.org S3 bucket.
-# Only runs when something in site/ (or this file) changes, so corpus updates don't redeploy.
+# Only runs when site/, the corpus spreadsheet (used by the Customize page) or this file changes,
+# so updates to the sounds themselves don't redeploy.
 # The file site/deploy-target decides where it goes:
 #   test -> https://hums-corpus.org/_test/index.html   (the live site is not touched)
 #   live -> https://hums-corpus.org/
 on:
   push:
     branches: [main]
-    paths: ["site/**", ".github/workflows/deploy-site.yml"]
+    paths: ["site/**", "HuMS/HuMS-Complete.csv", ".github/workflows/deploy-site.yml"]
   workflow_dispatch:
 
 permissions:
@@ -33,10 +34,13 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
     steps:
-      # Check out only the website, not the 1.3 GB of corpus audio.
+      # Check out only the website and the corpus spreadsheet, not the 1.5 GB of audio.
       - uses: actions/checkout@v4
         with:
-          sparse-checkout: site
+          sparse-checkout: |
+            /site/
+            /HuMS/HuMS-Complete.csv
+          sparse-checkout-cone-mode: false
 
       - uses: actions/setup-node@v4
         with:
