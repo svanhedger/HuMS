@@ -22,13 +22,6 @@ layout: base.njk
    {{ p | md | safe }}
 {%- endfor %}
   </div>
-  <aside>   
-   <dl class="stats">
-{%- for s in about.stats %}
-    <div><dt>{{ s.value }}</dt><dd>{{ s.label }}</dd></div>
-{%- endfor %}
-   </dl>
-   <figure class="logo"><img src="/images/research-hums.svg" alt="HuMS Corpus logo: a brain split between speech and music" width="160" height="80"></figure>
-  </aside>
+
  </div>
 </section>
